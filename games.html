@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giochi Google Play — John Whale</title>
+<meta name="description" content="Giochi Android indipendenti di John Whale su Google Play Store: Ladro di cavalli 1038 (Horse Thief 1038), Star Drifter 2 e Lobshire. 100% gratuiti, offline, senza pubblicità.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.johnwhale.com/games.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.johnwhale.com/games.html">
+<meta property="og:site_name" content="John Whale">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Giochi Google Play — John Whale">
+<meta property="og:description" content="Giochi Android indie 100% gratuiti, offline e senza pubblicità. Primo titolo: Horse Thief 1038 / Ladro di cavalli 1038.">
+<meta property="og:image" content="https://www.johnwhale.com/assets/games/ht1038_feature_en.png">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Giochi Google Play — John Whale">
+<meta name="twitter:description" content="Giochi Android indie 100% gratuiti, offline e senza pubblicità. Primo titolo: Horse Thief 1038 / Ladro di cavalli 1038.">
+<meta name="twitter:image" content="https://www.johnwhale.com/assets/games/ht1038_feature_en.png">
+
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Horse Thief 1038",
+  "alternateName": "Ladro di cavalli 1038",
+  "operatingSystem": "Android",
+  "applicationCategory": "Game",
+  "genre": ["Action", "Adventure"],
+  "inLanguage": ["it", "en"],
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "Gianluca Savona",
+    "alternateName": "John Whale",
+    "url": "https://www.johnwhale.com"
+  },
+  "url": "https://www.johnwhale.com/games.html",
+  "image": "https://www.johnwhale.com/assets/games/ht1038_feature_en.png"
+}
+</script>
+
+<style>
+:root {
+  --bg:     #0d1518; --bg2: #121c20; --bg3: #162028;
+  --border: #1e293b; --text: #d1d5db; --muted: #8b95a5;
+  --accent: #2ecc71; --white: #f1f5f9;
+  --mono:  'Ubuntu Mono', monospace;
+  --sans:  'Ubuntu', sans-serif;
+  --r: 4px; --rl: 10px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--bg); }
+body { background: transparent; color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+/* ── SFONDO ANIMATO ── */
+#bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; pointer-events: none; }
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; left: 0; right: 0; z-index: 200;
+  height: 52px; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5rem;
+  background: rgba(13,21,24,.92); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-logo { display: flex; align-items: center; gap: 9px; font-family: var(--mono); font-weight: 700; font-size: 13px; letter-spacing: .2em; color: var(--white); text-decoration: none; }
+.nav-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.nav-right { display: flex; align-items: center; gap: 1.25rem; }
+.nav-back { font-family: var(--mono); font-size: 12px; color: var(--muted); text-decoration: none; transition: color .15s; }
+.nav-back:hover { color: var(--accent); }
+.lang-switch { display: inline-flex; border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; }
+.lang-btn {
+  background: transparent; border: none; color: var(--muted); cursor: pointer;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .1em; padding: .28rem .65rem;
+  transition: background .15s, color .15s;
+}
+.lang-btn.active { background: var(--accent); color: #0d1518; font-weight: 700; }
+.lang-btn:not(.active):hover { color: var(--white); }
+
+/* ── LAYOUT ── */
+.container { max-width: 960px; margin: 0 auto; padding: 0 2.5rem; }
+.page-header { padding: 4rem 0 2.75rem; border-bottom: 1px solid var(--border); }
+.section-label { font-family: var(--mono); font-size: 11px; letter-spacing: .22em; color: var(--accent); text-transform: uppercase; display: flex; align-items: center; gap: .75rem; margin-bottom: 1.25rem; }
+.section-label::before { content: ''; width: 2rem; height: 1px; background: var(--accent); display: inline-block; }
+h1 { font-family: var(--sans); font-size: clamp(2.1rem, 5vw, 3.2rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 1rem; }
+h1 em { font-style: normal; color: var(--accent); }
+p.lead { color: var(--text); max-width: 64ch; line-height: 1.8; }
+
+section { padding: 3.5rem 0; border-bottom: 1px solid var(--border); }
+section:last-of-type { border-bottom: none; }
+
+/* ── FEATURED GAME CARD ── */
+.game-card {
+  background: var(--bg2); border: 1px solid var(--border); border-radius: var(--rl);
+  overflow: hidden;
+}
+.game-head {
+  display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap;
+  padding: 1.75rem 2rem; border-bottom: 1px solid var(--border);
+}
+.game-icon {
+  width: 68px; height: 68px; border-radius: 14px; border: 1px solid var(--border);
+  image-rendering: pixelated; flex-shrink: 0; display: block;
+}
+.game-title-wrap { flex: 1; min-width: 220px; }
+.game-title { font-size: 1.55rem; font-weight: 500; color: var(--white); line-height: 1.2; margin-bottom: .35rem; }
+.game-meta { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .04em; }
+.status-badge {
+  display: inline-flex; align-items: center; gap: .45rem;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent); background: rgba(46,204,113,.09); border: 1px solid rgba(46,204,113,.35);
+  border-radius: var(--r); padding: .35rem .75rem;
+}
+.status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+.feature-banner {
+  width: 100%; height: auto; display: block; image-rendering: pixelated;
+  border-bottom: 1px solid var(--border); background: #14122a;
+}
+
+.game-body { padding: 2rem; }
+.game-desc { color: var(--text); line-height: 1.8; margin-bottom: 1.4rem; max-width: 72ch; }
+.tags { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1.75rem; }
+.tag {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .04em;
+  border: 1px solid var(--border); background: var(--bg3); border-radius: var(--r);
+  padding: .22rem .65rem; color: var(--text);
+}
+
+.shots-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: .9rem;
+  margin-bottom: 2rem;
+}
+.shot-btn {
+  padding: 0; border: 1px solid var(--border); border-radius: var(--r); overflow: hidden;
+  background: #0a1012; cursor: pointer; display: block; transition: border-color .15s, transform .15s;
+}
+.shot-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
+.shot-btn img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+
+.actions { display: flex; flex-wrap: wrap; gap: .85rem; align-items: center; margin-bottom: 1.25rem; }
+.btn {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .08em; border-radius: var(--r);
+  padding: .68rem 1.35rem; cursor: pointer; border: 1px solid;
+  display: inline-flex; align-items: center; gap: .55rem; text-decoration: none;
+  transition: all .15s;
+}
+.btn-primary { background: var(--accent); color: #0d1518; border-color: var(--accent); font-weight: 700; }
+.btn-primary:hover { background: #27ae60; border-color: #27ae60; }
+.btn-outline { background: transparent; color: var(--accent); border-color: var(--accent); }
+.btn-outline:hover { background: rgba(46,204,113,.08); }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-ghost:hover { border-color: var(--text); color: var(--white); }
+
+.notice {
+  background: var(--bg3); border: 1px solid rgba(46,204,113,.22); border-left: 3px solid var(--accent);
+  border-radius: var(--r); padding: 1rem 1.25rem; font-size: 14px; color: var(--text); line-height: 1.7;
+}
+.notice strong { color: var(--white); }
+.notice a { color: var(--accent); text-decoration: none; }
+.notice a:hover { text-decoration: underline; }
+
+/* ── NEXT GAMES ── */
+.next-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 1.5rem; }
+.next-card {
+  background: var(--bg2); border: 1px solid var(--border); border-radius: var(--rl);
+  padding: 1.5rem;
+}
+.next-tag { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: .5rem; }
+.next-title { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: .5rem; }
+.next-desc { font-size: 14px; color: var(--muted); line-height: 1.7; }
+.next-link {
+  display: inline-block; margin-top: .85rem; font-family: var(--mono); font-size: 11px;
+  letter-spacing: .06em; color: var(--accent); text-decoration: none;
+}
+.next-link:hover { text-decoration: underline; }
+
+/* ── KO-FI BOX ── */
+.kofi-box {
+  background: var(--bg2); border: 1px solid var(--border); border-radius: var(--rl);
+  padding: 2rem; display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 1.5rem;
+}
+.kofi-text { max-width: 56ch; }
+.kofi-title { font-size: 1.25rem; font-weight: 400; color: var(--white); margin-bottom: .45rem; }
+.kofi-desc { font-size: 14.5px; color: var(--muted); line-height: 1.75; }
+
+/* ── LIGHTBOX ── */
+#lightbox {
+  position: fixed; inset: 0; z-index: 400; display: none;
+  align-items: center; justify-content: center; padding: 1.5rem;
+  background: rgba(7,11,14,.92); backdrop-filter: blur(6px); cursor: zoom-out;
+}
+#lightbox.open { display: flex; }
+#lightbox img { max-width: min(1100px, 95vw); max-height: 88vh; border-radius: var(--r); border: 1px solid var(--border); }
+
+/* ── FOOTER ── */
+footer { border-top: 1px solid var(--border); padding: 3rem 2.5rem 2rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem; }
+.footer-mark { font-family: var(--mono); font-weight: 700; font-size: 18px; letter-spacing: .14em; color: var(--white); }
+.footer-mark span { color: var(--accent); }
+.footer-sub { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: .35rem; }
+.footer-links { display: flex; flex-direction: column; gap: .4rem; }
+.footer-links a { font-family: var(--mono); font-size: 12px; color: var(--muted); text-decoration: none; transition: color .15s; }
+.footer-links a:hover { color: var(--accent); }
+.footer-copy { text-align: center; font-family: var(--mono); font-size: 10px; color: var(--border); padding: 0 2.5rem 1.5rem; letter-spacing: .08em; }
+
+/* ── VISIBILITÀ LINGUE ── */
+html[lang="it"] [data-lang="en"] { display: none; }
+html[lang="en"] [data-lang="it"] { display: none; }
+
+@media(max-width:720px) {
+  .shots-grid, .next-grid { grid-template-columns: 1fr; }
+  .game-head, .game-body { padding: 1.35rem; }
+}
+@media(max-width:520px) {
+  .container { padding: 0 1.25rem; }
+  nav { padding: 0 1.25rem; }
+  .nav-back { display: none; }
+}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <span class="nav-dot"></span>
+    JOHN WHALE
+  </a>
+  <div class="nav-right">
+    <a href="index.html" class="nav-back">
+      <span data-lang="it">← Torna alla Home</span>
+      <span data-lang="en">← Back to Home</span>
+    </a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="lang-btn active" id="btnIt">IT</button>
+      <button type="button" class="lang-btn" id="btnEn">EN</button>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+  <header class="page-header">
+    <div class="section-label">Google Play Store</div>
+    <h1>
+      <span data-lang="it">Giochi <em>Android.</em></span>
+      <span data-lang="en">Android <em>Games.</em></span>
+    </h1>
+    <p class="lead" data-lang="it">
+      Piccoli videogiochi indipendenti sviluppati con filosofia Economic Ways: 100% gratuiti, giocabili offline, senza pubblicità, senza acquisti in-app e senza raccolta dati.
+    </p>
+    <p class="lead" data-lang="en">
+      Independent mobile games built with Economic Ways: 100% free, playable offline, with no ads, no in-app purchases, and zero data tracking.
+    </p>
+  </header>
+
+  <section id="horse-thief-1038">
+    <div class="section-label">
+      <span data-lang="it">01 — Primo titolo</span>
+      <span data-lang="en">01 — First Release</span>
+    </div>
+
+    <article class="game-card">
+      <div class="game-head">
+        <img src="assets/games/ht1038_icon.png" alt="Horse Thief 1038 icon" class="game-icon" width="68" height="68">
+        <div class="game-title-wrap">
+          <h2 class="game-title">
+            <span data-lang="it">Ladro di cavalli 1038</span>
+            <span data-lang="en">Horse Thief 1038</span>
+          </h2>
+          <div class="game-meta">com.johnwhale.horsethief1038 · Android 8.0+ · IT / EN</div>
+        </div>
+        <span class="status-badge">
+          <span class="status-dot"></span>
+          <span data-lang="it">Test chiuso su Google Play</span>
+          <span data-lang="en">Google Play Closed Testing</span>
+        </span>
+      </div>
+
+      <img src="assets/games/ht1038_feature_it.png" alt="Ladro di cavalli 1038" class="feature-banner" data-lang="it" width="1024" height="500">
+      <img src="assets/games/ht1038_feature_en.png" alt="Horse Thief 1038" class="feature-banner" data-lang="en" width="1024" height="500">
+
+      <div class="game-body">
+        <p class="game-desc" data-lang="it">
+          Anno 1038 d.C. Un'avventura d'azione 2.5D dall'alto in cinque Atti: vesti i panni di Brando tra il borgo fluviale di Boscotenne, il fiordo innevato di Myrkvik, il ponte di una galea pirata e il porto saraceno di Bab Taraz. Ruba cavalli e carri, entra in taverne e fucine, semina la ronda e naviga verso la tappa successiva.
+        </p>
+        <p class="game-desc" data-lang="en">
+          1038 AD. A top-down 2.5D pixel-art action adventure across five Acts: step into the boots of Brando across the river town of Boscotenne, the snowbound fjord of Myrkvik, a pirate galley at sea, and the Saracen port of Bab Taraz. Steal horses and carts, enter taverns and smithies, shake off the watch, and sail overseas.
+        </p>
+
+        <div class="tags">
+          <span class="tag"><span data-lang="it">5 Atti · 3 città + mare</span><span data-lang="en">5 Acts · 3 cities + sea</span></span>
+          <span class="tag">100% Offline</span>
+          <span class="tag"><span data-lang="it">Gratis · Zero pubblicità</span><span data-lang="en">Free · No Ads</span></span>
+          <span class="tag"><span data-lang="it">Zero raccolta dati</span><span data-lang="en">Zero Data Collected</span></span>
+          <span class="tag"><span data-lang="it">Italiano / English</span><span data-lang="en">English / Italian</span></span>
+        </div>
+
+        <div class="shots-grid">
+          <button type="button" class="shot-btn" data-full="assets/games/ht1038_boscotenne.webp" aria-label="Boscotenne">
+            <img src="assets/games/ht1038_boscotenne.webp" alt="Boscotenne — borgo medievale" loading="lazy">
+          </button>
+          <button type="button" class="shot-btn" data-full="assets/games/ht1038_taverna.webp" aria-label="Taverna">
+            <img src="assets/games/ht1038_taverna.webp" alt="Interno taverna" loading="lazy">
+          </button>
+          <button type="button" class="shot-btn" data-full="assets/games/ht1038_myrkvik.webp" aria-label="Myrkvik">
+            <img src="assets/games/ht1038_myrkvik.webp" alt="Myrkvik — fiordo nordico" loading="lazy">
+          </button>
+          <button type="button" class="shot-btn" data-full="assets/games/ht1038_nave.webp" aria-label="Nave pirata">
+            <img src="assets/games/ht1038_nave.webp" alt="Ponte della nave pirata" loading="lazy">
+          </button>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:hi@johnwhale.com?subject=Horse%20Thief%201038%20%E2%80%94%20Beta%20Tester%20Android&body=Ciao%2C%20ecco%20la%20mia%20email%20Gmail%20del%20Play%20Store%20per%20il%20test%20chiuso%3A%20">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+            <span data-lang="it">Partecipa al Test chiuso (Google Play)</span>
+            <span data-lang="en">Join Closed Testing (Google Play)</span>
+          </a>
+          <a class="btn btn-outline" href="https://www.johnwhale.com/ladro-di-cavalli-1038/" target="_blank" rel="noopener">
+            <span data-lang="it">Versione web desktop →</span>
+            <span data-lang="en">Desktop Web Version →</span>
+          </a>
+          <a class="btn btn-ghost" href="privacy-horsethief1038.html">
+            Privacy Policy
+          </a>
+        </div>
+
+        <div class="notice">
+          <p data-lang="it">
+            <strong>Stato Google Play:</strong> il gioco è nella fase di <em>Test chiuso</em> richiesta da Google prima della pubblicazione pubblica (14 giorni con beta tester Android). Se vuoi provarlo gratis in anteprima sul telefono, scrivimi a <a href="mailto:hi@johnwhale.com">hi@johnwhale.com</a> l'indirizzo Gmail del tuo Play Store e ti invio il link ufficiale di download.
+          </p>
+          <p data-lang="en">
+            <strong>Google Play status:</strong> the game is currently in Google Play's <em>Closed Testing</em> phase before public Production release (14 days with Android testers). Want free early access? Email the Gmail address linked to your Play Store to <a href="mailto:hi@johnwhale.com">hi@johnwhale.com</a> and I'll send you the official opt-in link.
+          </p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="upcoming">
+    <div class="section-label">
+      <span data-lang="it">02 — In cantiere</span>
+      <span data-lang="en">02 — In Development</span>
+    </div>
+    <div class="next-grid">
+      <div class="next-card">
+        <div class="next-tag">Android · Google Play · WIP</div>
+        <div class="next-title">Star Drifter 2</div>
+        <p class="next-desc" data-lang="it">Avventura sci-fi in cinque Atti tra esplorazione spaziale 2D, abbordaggi, pianeti 2.5D, meteo dinamico e portali Stargate. Stessa filosofia: offline e zero tracciamento.</p>
+        <p class="next-desc" data-lang="en">Five-Act sci-fi adventure spanning 2D space exploration, ship boarding, 2.5D planetary landings, dynamic weather, and Stargates. Offline-first and tracking-free.</p>
+        <a href="https://star-drifter.johnwhale.com" target="_blank" rel="noopener" class="next-link">
+          <span data-lang="it">Gioca Star Drifter 1 su web (desktop) →</span>
+          <span data-lang="en">Play Star Drifter 1 on web (desktop) →</span>
+        </a>
+      </div>
+      <div class="next-card">
+        <div class="next-tag">Android · WIP</div>
+        <div class="next-title">Lobshire</div>
+        <p class="next-desc" data-lang="it">Party game medievale ambientato nel mondo del 1038: sfide rapide a palle di neve con oggetti casuali e partite locali tra telefoni vicini.</p>
+        <p class="next-desc" data-lang="en">Fast-paced medieval party game set in the world of 1038: chaotic snowball matches with random items and local nearby play between phones.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="section-label">
+      <span data-lang="it">03 — Supporta il progetto</span>
+      <span data-lang="en">03 — Support</span>
+    </div>
+    <div class="kofi-box">
+      <div class="kofi-text">
+        <h2 class="kofi-title">
+          <span data-lang="it">Ti è piaciuto un gioco?</span>
+          <span data-lang="en">Enjoyed one of the games?</span>
+        </h2>
+        <p class="kofi-desc" data-lang="it">
+          Tutti i titoli sono pubblicati gratis, senza banner, senza acquisti in-app e senza tracciamento. Se vuoi sostenere lo sviluppo dei prossimi giochi puoi offrire un caffè su Ko-fi.
+        </p>
+        <p class="kofi-desc" data-lang="en">
+          Every game is released free, with no banner ads, no in-app purchases, and no tracking. If you had fun and want to support upcoming releases, you can buy me a coffee on Ko-fi.
+        </p>
+      </div>
+      <a href="https://ko-fi.com/johnwhale" target="_blank" rel="noopener" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+        <span data-lang="it">Offrimi un caffè su Ko-fi →</span>
+        <span data-lang="en">Buy me a coffee on Ko-fi →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot">
+  <img id="lightboxImg" src="" alt="Screenshot">
+</div>
+
+<footer>
+  <div>
+    <div class="footer-mark">JOHN <span>W</span>HALE</div>
+    <div class="footer-sub">Economic Ways · johnwhale.com · Bergamo, IT</div>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="games.html">Play Store</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="privacy-horsethief1038.html">Privacy Horse Thief 1038</a>
+  </div>
+  <div class="footer-links">
+    <a href="https://github.com/johnwhaledev/" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/gianluca-savona/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://ko-fi.com/johnwhale" target="_blank" rel="noopener">Ko-fi</a>
+    <a href="mailto:hi@johnwhale.com">hi@johnwhale.com</a>
+  </div>
+</footer>
+<div class="footer-copy">JOHN WHALE © 2026 — Economic Ways.</div>
+
+<script>
+/* ── LINGUA IT / EN ── */
+(function () {
+  const CHIAVE = 'jw_games_lang';
+  const btnIt = document.getElementById('btnIt');
+  const btnEn = document.getElementById('btnEn');
+
+  function imposta(lang) {
+    const codice = lang === 'en' ? 'en' : 'it';
+    document.documentElement.lang = codice;
+    document.title = codice === 'en'
+      ? 'Google Play Games — John Whale'
+      : 'Giochi Google Play — John Whale';
+    btnIt.classList.toggle('active', codice === 'it');
+    btnEn.classList.toggle('active', codice === 'en');
+    try { localStorage.setItem(CHIAVE, codice); } catch (e) { /* storage non disponibile */ }
+  }
+
+  const q = new URLSearchParams(location.search).get('lang');
+  let iniziale = null;
+  if (q === 'en' || q === 'it') iniziale = q;
+  if (!iniziale) {
+    try { iniziale = localStorage.getItem(CHIAVE); } catch (e) { /* storage non disponibile */ }
+  }
+  if (!iniziale) {
+    iniziale = (navigator.language || 'it').toLowerCase().startsWith('it') ? 'it' : 'en';
+  }
+  imposta(iniziale);
+
+  btnIt.addEventListener('click', () => imposta('it'));
+  btnEn.addEventListener('click', () => imposta('en'));
+})();
+
+/* ── LIGHTBOX SCREENSHOT ── */
+(function () {
+  const lb = document.getElementById('lightbox');
+  const img = document.getElementById('lightboxImg');
+  document.querySelectorAll('.shot-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      img.src = btn.dataset.full;
+      img.alt = btn.getAttribute('aria-label') || 'Screenshot';
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') lb.classList.remove('open');
+  });
+})();
+
+/* ── SFONDO ANIMATO (identico al resto del sito) ── */
+(function () {
+  const canvas = document.getElementById('bg');
+  const ctx = canvas.getContext('2d');
+  let W, H, cols, pts, rings, frame = 0, nextSonar;
+  const COL_W = 15;
+  const CHARS = '0123456789ABCDEF♩♪+×∑∂░▒01ME51N▓SAP⟨⟩{}[]//'.split('');
+
+  function init() {
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    const N_COLS = Math.ceil(W / COL_W), N_ROWS = Math.ceil(H / COL_W) + 2;
+    cols = Array.from({ length: N_COLS }, () => ({
+      y: Math.random() * H, speed: 0.12 + Math.random() * 0.22,
+      chars: Array.from({ length: N_ROWS }, () => CHARS[Math.floor(Math.random() * CHARS.length)]),
+      opacity: 0.02 + Math.random() * 0.035,
+      changeCounters: Array.from({ length: N_ROWS }, () => Math.random() * 120),
+      changeIntervals: Array.from({ length: N_ROWS }, () => 80 + Math.random() * 300),
+    }));
+    pts = Array.from({ length: 24 }, () => ({
+      x: Math.random() * W, y: Math.random() * H,
+      vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3,
+      r: 1.5 + Math.random() * 1.8, pulse: Math.random() * Math.PI * 2,
+    }));
+    rings = []; nextSonar = 80 + Math.random() * 120;
+  }
+
+  function draw() {
+    ctx.fillStyle = '#0d1518'; ctx.fillRect(0, 0, W, H);
+    ctx.font = `${COL_W * 0.78}px 'Ubuntu Mono', monospace`; ctx.textBaseline = 'top';
+    cols.forEach((col, ci) => {
+      col.y += col.speed;
+      const nRows = col.chars.length;
+      col.chars.forEach((ch, ri) => {
+        col.changeCounters[ri]++;
+        if (col.changeCounters[ri] > col.changeIntervals[ri]) {
+          col.chars[ri] = CHARS[Math.floor(Math.random() * CHARS.length)];
+          col.changeCounters[ri] = 0; col.changeIntervals[ri] = 80 + Math.random() * 300;
+        }
+        const py = (ri * COL_W - col.y % (nRows * COL_W) + nRows * COL_W) % (nRows * COL_W);
+        const edgeFade = Math.max(0, Math.min(py / 80, 1) * Math.min((H - py) / 80, 1));
+        ctx.fillStyle = `rgba(46,204,113,${(col.opacity * edgeFade).toFixed(3)})`;
+        ctx.fillText(ch, ci * COL_W, py);
+      });
+    });
+    frame++;
+    pts.forEach(p => {
+      p.x += p.vx + Math.sin(frame * 0.008 + p.pulse) * 0.05;
+      p.y += p.vy + Math.cos(frame * 0.008 + p.pulse) * 0.05;
+      if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
+      if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(46,204,113,0.16)'; ctx.fill();
+    });
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y, d = Math.sqrt(dx * dx + dy * dy);
+      if (d < 130) {
+        ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y);
+        ctx.strokeStyle = `rgba(46,204,113,${((1 - d / 130) * 0.08).toFixed(3)})`; ctx.lineWidth = 0.6; ctx.stroke();
+      }
+    }
+    nextSonar--;
+    if (nextSonar <= 0) {
+      const p = pts[Math.floor(Math.random() * pts.length)];
+      rings.push({ x: p.x, y: p.y, r: 0, alpha: 0.2, maxR: 140 });
+      nextSonar = 100 + Math.random() * 160;
+    }
+    for (let i = rings.length - 1; i >= 0; i--) {
+      const ring = rings[i];
+      ring.r += 1.05; ring.alpha *= 0.968;
+      if (ring.alpha < 0.003 || ring.r > ring.maxR) { rings.splice(i, 1); continue; }
+      ctx.beginPath(); ctx.arc(ring.x, ring.y, ring.r, 0, Math.PI * 2);
+      ctx.strokeStyle = `rgba(46,204,113,${ring.alpha.toFixed(3)})`; ctx.lineWidth = 0.8; ctx.stroke();
+    }
+    requestAnimationFrame(draw);
+  }
+
+  window.addEventListener('resize', init); init(); draw();
+})();
+</script>
+<script data-goatcounter="https://johnwhaledev.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -8,6 +8,7 @@
 ## Pagine principali
 
 - [Home](https://www.johnwhale.com/): profilo, competenze, progetti
+- [Giochi Google Play](https://www.johnwhale.com/games.html): vetrina dei giochi Android di John Whale (Horse Thief 1038 / Ladro di cavalli 1038, Star Drifter 2, Lobshire — 100% gratuiti, offline, senza pubblicità)
 - [La fabbrica di software](https://www.johnwhale.com/fabbrica.html): articolo su
   come Gianluca applica il metodo da analista tempi e metodi allo sviluppo
   AI-assistito dei propri progetti
